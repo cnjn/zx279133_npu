@@ -1,0 +1,27 @@
+{'A raw-addr': '001806a000600533', 'A2 raw-addr sdt0': '', 'B hi=00': '', 'C exp88': ''}
+ok
+[exit 0]
+
+tables before {'#34/0': [52895744, 0, 0, 0], '#25/0..3': [117440512, 117440512, 100663296, 67108864], '#3/3': [2684551936, 2684551937, 2684551938, 2684551939]}
+write /tmp/op19b.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+
+threads (0, 0) cpu (True, 3, 596171)
+A raw-addr         in=['0x4218', '0x0'] -> NO REPLY
+    threads (0, 0)  cpu path ok/ping/idm (True, 3, 596177)
+A raw-addr         in=['0x180', '0x0'] -> NO REPLY
+    threads (0, 0)  cpu path ok/ping/idm (True, 3, 596180)
+A2 raw-addr sdt0   in=['0x4218', '0x0'] -> NO REPLY
+    threads (0, 0)  cpu path ok/ping/idm (True, 3, 596183)
+B hi=00            in=['0x3', '0x0'] -> NO REPLY
+    threads (0, 0)  cpu path ok/ping/idm (True, 3, 596189)
+C exp88            in=['0xa1a2a3a4', '0x2'] -> NO REPLY
+    threads (1, 0)  cpu path ok/ping/idm (False, 0, 596189)
+    CPU PATH DOWN after C exp88
+    tables after {'#34/0': [52895744, 0, 0, 0], '#25/0..3': [117440512, 117440512, 100663296, 67108864], '#3/3': [2684551936, 2684551937, 2684551938, 2684551939]}
+write /etc/mcode/mcode_133.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+
+final (False, 0, 596189)

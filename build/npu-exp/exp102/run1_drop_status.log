@@ -1,0 +1,244 @@
+=== echo df1 100000 f > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x001040000000001f, inst3: 0x0010c0000001001f
+get inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x001040000000001f, inst3: 0x0010c0000001001f
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf0, inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x001040000000001f, inst3: 0x0010c0000001001f
+set inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x001040000000001f, inst3: 0x0010c0000001001f
+=== echo df2 10806f9 86fe9f60 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x001040000000001f, inst3: 0x0010c0000001001f
+get inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x001040000000001f, inst3: 0x0010c0000001001f
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf0, inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x010806f986fe9f60, inst3: 0x0010c0000001001f
+set inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x010806f986fe9f60, inst3: 0x0010c0000001001f
+=== echo df3 2906e2a 7a7c6 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x010806f986fe9f60, inst3: 0x0010c0000001001f
+get inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x010806f986fe9f60, inst3: 0x0010c0000001001f
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf0, inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x010806f986fe9f60, inst3: 0x02906e2a0007a7c6
+set inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x010806f986fe9f60, inst3: 0x02906e2a0007a7c6
+=== echo df4 10806fa 86fe8520 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+get inst0_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf4, inst0: 0x010806fa86fe8520, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+set inst0_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+=== echo df5 180000 a0 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+get inst0_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf4, inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+set inst0_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+=== echo df6 180000 40 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+get inst0_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf4, inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0705400018280523
+set inst0_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0705400018280523
+=== echo df7 180000 40 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0705400018280523
+get inst0_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0705400018280523
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf4, inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+set inst0_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+=== echo df8 180000 60 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+get inst0_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf8, inst0: 0x0018000000000060, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+set inst0_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+=== echo df9 180000 40 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+get inst0_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf8, inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+set inst0_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+=== echo dfa 180000 40 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+get inst0_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf8, inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0707400018800527
+set inst0_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0707400018800527
+=== echo dfb 180000 80 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0707400018800527
+get inst0_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0707400018800527
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf8, inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+set inst0_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+=== echo dfc 180000 40 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdfc, get inst0: 0x05223ea5dbe80520, inst1: 0x050380a540000526, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+get inst0_pc = 0xdfc, get inst0: 0x05223ea5dbe80520, inst1: 0x050380a540000526, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdfc, inst0: 0x0018000000000040, inst1: 0x050380a540000526, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+set inst0_pc = 0xdfc, get inst0: 0x0018000000000040, inst1: 0x050380a540000526, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+=== echo dfd 5100008 520 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdfc, get inst0: 0x0018000000000040, inst1: 0x050380a540000526, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+get inst0_pc = 0xdfc, get inst0: 0x0018000000000040, inst1: 0x050380a540000526, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdfc, inst0: 0x0018000000000040, inst1: 0x0510000800000520, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+set inst0_pc = 0xdfc, get inst0: 0x0018000000000040, inst1: 0x0510000800000520, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+=== echo 13b7 1100000 6f88520 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0x13b4, get inst0: 0x0504d10180000525, inst1: 0x05020d0fc0000520, inst2: 0x0502090f80000520, inst3: 0x001000000000000f
+get inst0_pc = 0x13b4, get inst0: 0x0504d10180000525, inst1: 0x05020d0fc0000520, inst2: 0x0502090f80000520, inst3: 0x001000000000000f
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0x13b4, inst0: 0x0504d10180000525, inst1: 0x05020d0fc0000520, inst2: 0x0502090f80000520, inst3: 0x0110000006f88520
+set inst0_pc = 0x13b4, get inst0: 0x0504d10180000525, inst1: 0x05020d0fc0000520, inst2: 0x0502090f80000520, inst3: 0x0110000006f88520
+[exit 0]
+
+harness installed, transparent ping: 3 / 3 (expect 3)
+T0 always, A=padA  010806fc06fd8520  ping=0/5  drops={'rsp_pc': '0x14ea'}  -> UNEXPECTED
+T1 never,  A=PC+1  010806fa86fd8120  ping=0/5  drops={'rsp_pc': '0x14ea'}  -> UNEXPECTED
+T2 never,  A=padA  010806fc06fd8120  ping=0/5  drops={'rsp': 8, 'rsp_pc': '0x14ea'}  -> H1
+T3 !r8.27, A=padA  010806fc06fd9f60  ping=0/5  drops={'rsp_pc': '0x14ea'}  -> UNEXPECTED
+T4 never,  A=11766  010816fb06fd8120  ping=0/5  drops={'flownum': 8, 'rsp_pc': '0x14ea'}  -> H1
+test word reset, ping: 3 / 3
+=== echo 13b7 100000 f > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0x13b4, get inst0: 0x0504d10180000525, inst1: 0x05020d0fc0000520, inst2: 0x0502090f80000520, inst3: 0x0110000006f88520
+get inst0_pc = 0x13b4, get inst0: 0x0504d10180000525, inst1: 0x05020d0fc0000520, inst2: 0x0502090f80000520, inst3: 0x0110000006f88520
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0x13b4, inst0: 0x0504d10180000525, inst1: 0x05020d0fc0000520, inst2: 0x0502090f80000520, inst3: 0x001000000000000f
+set inst0_pc = 0x13b4, get inst0: 0x0504d10180000525, inst1: 0x05020d0fc0000520, inst2: 0x0502090f80000520, inst3: 0x001000000000000f
+=== echo df1 4080000 19180b9b > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x010806f986fe9f60, inst3: 0x02906e2a0007a7c6
+get inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x001000000000000f, inst2: 0x010806f986fe9f60, inst3: 0x02906e2a0007a7c6
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf0, inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x010806f986fe9f60, inst3: 0x02906e2a0007a7c6
+set inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x010806f986fe9f60, inst3: 0x02906e2a0007a7c6
+=== echo df2 104000 1f > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x010806f986fe9f60, inst3: 0x02906e2a0007a7c6
+get inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x010806f986fe9f60, inst3: 0x02906e2a0007a7c6
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf0, inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x001040000000001f, inst3: 0x02906e2a0007a7c6
+set inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x001040000000001f, inst3: 0x02906e2a0007a7c6
+=== echo df3 10c000 1001f > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x001040000000001f, inst3: 0x02906e2a0007a7c6
+get inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x001040000000001f, inst3: 0x02906e2a0007a7c6
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf0, inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x001040000000001f, inst3: 0x0010c0000001001f
+set inst0_pc = 0xdf0, get inst0: 0x010806f881608520, inst1: 0x0408000019180b9b, inst2: 0x001040000000001f, inst3: 0x0010c0000001001f
+=== echo df4 114000 1001f > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+get inst0_pc = 0xdf4, get inst0: 0x010806fa86fe8520, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf4, inst0: 0x001140000001001f, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+set inst0_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+=== echo df5 11c000 1001f > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+get inst0_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x00180000000000a0, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf4, inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+set inst0_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+=== echo df6 7050000 18100523 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+get inst0_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0018000000000040, inst3: 0x0018000000000040
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf4, inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0018000000000040
+set inst0_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0018000000000040
+=== echo df7 7054000 18280523 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0018000000000040
+get inst0_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0018000000000040
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf4, inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+set inst0_pc = 0xdf4, get inst0: 0x001140000001001f, inst1: 0x0011c0000001001f, inst2: 0x0705000018100523, inst3: 0x0705400018280523
+=== echo df8 705c000 18380527 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+get inst0_pc = 0xdf8, get inst0: 0x0018000000000060, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf8, inst0: 0x0705c00018380527, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+set inst0_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+=== echo df9 7064000 18480527 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+get inst0_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0018000000000040, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf8, inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+set inst0_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+=== echo dfa 706c000 18580527 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+get inst0_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0018000000000040, inst3: 0x0018000000000080
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf8, inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0018000000000080
+set inst0_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0018000000000080
+=== echo dfb 7074000 18800527 > /sys/devices/platform/np/ppu_debug/inst_set
+[se_smmu0_read] addr_ind : 0x484080, table_word32_len : 4
+cmd_ind:0x8000000
+  cpu_ind_rw: 0, cpu_rd_mode: 0, cpu_stat_or_sdt: 0, cpu_req_mode: 2
+[pps_glb_get_se_ikey_agclk_en] return ok. value = 0
+[se_smmu0_read] success.
+[se_eram_table_get_by_sdt_info_with_free] success
+[se_smmu0_read] addr_ind : 0x484280, table_word32_len : 4
+cmd_ind:0x8000000
+  cpu_ind_rw: 0, cpu_rd_mode: 0, cpu_stat_or_sdt: 0, cpu_req_mode: 2
+[pps_glb_get_se_ikey_agclk_en] return ok. value = 0
+[se_smmu0_read] success.
+[se_eram_table_get_by_sdt_info_with_free] success
+[se_smmu0_read] addr_ind : 0x4840c0, table_word32_len : 4
+cmd_ind:0x8000000
+  cpu_ind_rw: 0, cpu_rd_mode: 0, cpu_stat_or_sdt: 0, cpu_req_mode: 2
+[pps_glb_get_se_ikey_agclk_en] return ok. value = 0
+[se_smmu0_read] success.
+[se_eram_table_get_by_sdt_info_with_free] success
+[se_smmu0_read] addr_ind : 0x4842c0, table_word32_len : 4
+cmd_ind:0x8000000
+  cpu_ind_rw: 0, cpu_rd_mode: 0, cpu_stat_or_sdt: 0, cpu_req_mode: 2
+[pps_glb_get_se_ikey_agclk_en] return ok. value = 0
+[se_smmu0_read] success.
+[se_eram_table_get_by_sdt_info_with_free] success
+[se_smmu0_read] addr_ind : 0x484100, table_word32_len : 4
+cmd_ind:0x8000000
+  cpu_ind_rw: 0, cpu_rd_mode: 0, cpu_stat_or_sdt: 0, cpu_req_mode: 2
+[pps_glb_get_se_ikey_agclk_en] return ok. value = 0
+[se_smmu0_read] success.
+[se_eram_table_get_by_sdt_info_with_free] success
+[se_smmu0_read] addr_ind : 0x484300, table_word32_len : 4
+cmd_ind:0x8000000
+  cpu_ind_rw: 0, cpu_rd_mode: 0, cpu_stat_or_sdt: 0, cpu_req_mode: 2
+[pps_glb_get_se_ikey_agclk_en] return ok. value = 0
+[se_smmu0_read] success.
+[se_eram_table_get_by_sdt_info_with_free] success
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0018000000000080
+get inst0_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0018000000000080
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdf8, inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+set inst0_pc = 0xdf8, get inst0: 0x0705c00018380527, inst1: 0x0706400018480527, inst2: 0x0706c00018580527, inst3: 0x0707400018800527
+=== echo dfc 5223ea5 dbe80520 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdfc, get inst0: 0x0018000000000040, inst1: 0x0510000800000520, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+get inst0_pc = 0xdfc, get inst0: 0x0018000000000040, inst1: 0x0510000800000520, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdfc, inst0: 0x05223ea5dbe80520, inst1: 0x0510000800000520, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+set inst0_pc = 0xdfc, get inst0: 0x05223ea5dbe80520, inst1: 0x0510000800000520, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+=== echo dfd 50380a5 40000526 > /sys/devices/platform/np/ppu_debug/inst_set
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_get_inst] inst_pc = 0xdfc, get inst0: 0x05223ea5dbe80520, inst1: 0x0510000800000520, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+get inst0_pc = 0xdfc, get inst0: 0x05223ea5dbe80520, inst1: 0x0510000800000520, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+[pps_glb_get_ppu_core_agclk_en] return ok. value = 0
+[ppu_set_inst] inst_num = 4, inst0_pc = 0xdfc, inst0: 0x05223ea5dbe80520, inst1: 0x050380a540000526, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+set inst0_pc = 0xdfc, get inst0: 0x05223ea5dbe80520, inst1: 0x050380a540000526, inst2: 0x0503e0aa00000527, inst3: 0x05023ab400000520
+[exit 0]
+
+{'ok': True, 'stuck_threads': 0, 'me_not_idle': 0, 'ping_replies': 3, 'idm_dma_to_cpu': 594609, 'eth0_rx': 594609, 'ping': '3 packets transmitted, 3 packets received, 0.0% packet loss\nround-trip min/avg/max/stddev = 0.589/0.636/0.676/0.036 ms'}

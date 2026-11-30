@@ -1,0 +1,27 @@
+installed; transparent ping 3 /3
+PC 11766 original word 0045044340ad2a07
+  pad=fall  T0 always, A=padA  ping 0/3
+  pad=fall  T1 never,  A=PC+1  ping 3/3
+  pad=fall  T2 never,  A=padA  ping 0/3
+  pad=fall  T3 !r8.27, A=padA  ping 0/3
+  pad=fall  T4 never,  A=11766  ping 0/3
+  pad=padA  T0 always, A=padA  ping 0/3
+  pad=padA  T1 never,  A=PC+1  ping 0/3
+  pad=padA  T2 never,  A=padA  ping 3/3
+  pad=padA  T3 !r8.27, A=padA  ping 3/3
+  pad=padA  T4 never,  A=11766  ping 0/3
+  pad=padB  T0 always, A=padA  ping 3/3
+  pad=padB  T1 never,  A=PC+1  ping 0/3
+  pad=padB  T2 never,  A=padA  ping 0/3
+  pad=padB  T3 !r8.27, A=padA  ping 0/3
+  pad=padB  T4 never,  A=11766  ping 0/3
+  pad=padHi T2 never,  A=padA  ping 0/3
+  pad=padHi T4 never,  A=11766  ping 3/3
+restored; {'ok': True, 'stuck_threads': 0, 'me_not_idle': 0, 'ping_replies': 3, 'idm_dma_to_cpu': 594972, 'eth0_rx': 594972, 'ping': '3 packets transmitted, 3 packets received, 0.0% packet loss\nround-trip min/avg/max/stddev = 0.571/0.884/1.358/0.341 ms'}
+RESULT T0 always, A=padA: landed on ['padB'] -> control ok
+RESULT T1 never,  A=PC+1: landed on ['fall'] -> control ok
+RESULT T2 never,  A=padA: landed on ['padA'] -> H1
+RESULT T3 !r8.27, A=padA: landed on ['padA'] -> H1
+RESULT T4 never,  A=11766: landed on ['padHi'] -> H1
+
+[exited with code 0]

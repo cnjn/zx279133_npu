@@ -540,6 +540,47 @@ class SemanticsTest(unittest.TestCase):
             n += r['got'] is not None
         self.assertEqual(n, 150)
 
+    def test_two_way_br_board_exp102(self):
+        """0108 bits 46:31 are the false target A, not an implicit PC+1 (board exp102,
+        harness at PC 3572: fall 3573, A pad 3576, B pad 3579, high pad 11766)."""
+        from npisa import Br
+        from np_flow import graph
+        pc = 3572
+        cases = [  # word, expected text, landing pad measured on the board
+            (0x010806fc06fd8520, 'br #3579, else #3576', 3579),           # always -> B
+            (0x010806fa86fd8120, '[0.9] br #3579', 3573),                 # never, A = PC+1
+            (0x010806fc06fd8120, '[0.9] br #3579, else #3576', 3576),     # never -> A
+            (0x010806fc06fd9f60, '[!r8.27] br #3579, else #3576', 3576),  # false on IPv4 -> A
+            (0x010816fb06fd8120, '[0.9] br #3579, else #11766', 11766),   # A above 8191
+        ]
+        for w, t, landed in cases:
+            f, d = decode(w, pc)
+            self.assertIs(f, Br)
+            self.assertEqual(f.text(d, lambda x: f'#{x}'), t)
+            self.assertEqual(parse(t, pc, {}), w)
+            taken = d['cond'] == 0x029
+            self.assertEqual(d['target'] if taken else d['alt'], landed)
+        self.assertEqual(code_targets(*decode(cases[2][0], pc)), (3579, 3576))
+        self.assertEqual(code_targets(*decode(cases[1][0], pc)), (3579,))
+        self.assertEqual(parse('br #3579', pc, {}), parse('br #3579, else #3573', pc, {}))
+        with self.assertRaises(ValueError):
+            parse('br #3579, #3576', pc, {})
+        # flow analysis follows A, not PC+1
+        prog = [0] * 3572 + [cases[2][0]] + [0] * 10
+        succ = graph(prog)[0]
+        self.assertEqual(sorted(succ[pc]), [3576, 3579])
+
+    def test_zwrt_esp_compare_words_board_exp103(self):
+        """fxfall ZWRT PC 11859/11883 words: board exp103 measured `b.ne x[7:0], 0x12`
+        (jumps for every low byte except 0x12); the corrected words jump only on 0x32."""
+        for pc, w, t in ((11859, 0x0290ba800006c647, 'b.ne r16[7:0], 0x12, #6006'),
+                         (11883, 0x0290ce100000a647, 'b.ne r2[7:0], 0x12, #6597'),
+                         (11859, 0x0290ba80000ec247, 'b.eq r16[7:0], 0x32, #6006'),
+                         (11883, 0x0290ce100008a247, 'b.eq r2[7:0], 0x32, #6597')):
+            f, d = decode(w, pc)
+            self.assertEqual(f.text(d, lambda x: f'#{x}'), t)
+            self.assertEqual(parse(t, pc, {}), w)
+
 
 if __name__ == '__main__':
     unittest.main()

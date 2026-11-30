@@ -1,0 +1,13 @@
+words 42 hazards []
+installed; normal ping 3 /3
+sent 9 reflected 9
+v4 UDP (control)   L4off(h3+8[27:21])= 34  class(h3+40[31:25])=0x49 v4=1 v6=0 tcp=0 udp=1 v4L3=14 v6L3=0 h3+68[23:16]=36 pkttype=0x10 r14[6:0]=34 | raw 04400001 92808e00 00000c00 2a240000 14000000 00400010 000c0e22 28800003
+v4 ICMP echo       L4off(h3+8[27:21])=  0  class(h3+40[31:25])=0x1e v4=1 v6=0 tcp=0 udp=0 v4L3=14 v6L3=0 h3+68[23:16]=0 pkttype=0x10 r14[6:0]=0 | raw 00000001 3c800e00 00000c00 00000000 14000000 00400010 000c0e00 28000003
+v4 ESP             L4off(h3+8[27:21])=  0  class(h3+40[31:25])=0x26 v4=1 v6=0 tcp=0 udp=0 v4L3=14 v6L3=0 h3+68[23:16]=0 pkttype=0x10 r14[6:0]=0 | raw 00000001 4c800e00 00000c00 00000000 14000000 00400010 000c0e00 28000003
+v4 AH              L4off(h3+8[27:21])=  0  class(h3+40[31:25])=0x27 v4=1 v6=0 tcp=0 udp=0 v4L3=14 v6L3=0 h3+68[23:16]=0 pkttype=0x10 r14[6:0]=0 | raw 00000001 4e800e00 00000c00 00000000 14000000 00400010 000c0e00 28000003
+v4 GRE             L4off(h3+8[27:21])=  0  class(h3+40[31:25])=0x49 v4=1 v6=0 tcp=0 udp=0 v4L3=14 v6L3=0 h3+68[23:16]=0 pkttype=0x10 r14[6:0]=0 | raw 00000001 92800e00 00000c00 00000000 14000000 00400010 000c0e00 28000003
+v4 IPIP            L4off(h3+8[27:21])=  0  class(h3+40[31:25])=0x49 v4=1 v6=0 tcp=0 udp=0 v4L3=14 v6L3=0 h3+68[23:16]=0 pkttype=0x10 r14[6:0]=0 | raw 00000001 92800e00 00000c00 00000000 14000000 00400010 000c0e00 28000003
+v6 UDP (control)   L4off(h3+8[27:21])= 54  class(h3+40[31:25])=0x49 v4=0 v6=1 tcp=0 udp=1 v4L3=0 v6L3=14 h3+68[23:16]=56 pkttype=0x12 r14[6:0]=54 | raw 06c00001 9240801c 00000c14 3e380000 14000000 00400012 000c0e36 24800003
+v6 ESP             L4off(h3+8[27:21])=  0  class(h3+40[31:25])=0x49 v4=0 v6=1 tcp=0 udp=0 v4L3=0 v6L3=14 h3+68[23:16]=0 pkttype=0x12 r14[6:0]=0 | raw 00000001 9240001c 00000c00 00000000 14000000 00400012 000c0e00 24000003
+v6 ICMPv6          L4off(h3+8[27:21])=  0  class(h3+40[31:25])=0x21 v4=0 v6=1 tcp=0 udp=0 v4L3=0 v6L3=14 h3+68[23:16]=0 pkttype=0x12 r14[6:0]=0 | raw 00000001 4240001c 00000c14 00000000 14000000 00400012 000c0e00 24000003
+restored; {'ok': True, 'stuck_threads': 0, 'me_not_idle': 0, 'ping_replies': 3, 'idm_dma_to_cpu': 595226, 'eth0_rx': 595226, 'ping': '3 packets transmitted, 3 packets received, 0.0% packet loss\nround-trip min/avg/max/stddev = 0.392/0.590/0.708/0.141 ms'}

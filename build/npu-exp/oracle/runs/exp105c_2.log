@@ -1,0 +1,15 @@
+ok
+[exit 0]
+
+write /tmp/op19c.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+
+start (0, 0) True
+C7 clean cond=[r8.27] word=001806a000601b73 reply=NO threads=(0, 0) cpu_ok=True ping=3
+C5 clean cond=009 word=001806a000600133 reply=NO threads=(1, 0) cpu_ok=False ping=0
+LETHAL: C5 clean cond=009
+write /etc/mcode/mcode_133.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+

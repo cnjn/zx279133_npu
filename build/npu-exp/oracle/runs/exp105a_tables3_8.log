@@ -1,0 +1,42 @@
+write /tmp/op19.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+
+health (0, 0)
+  REF op2 idx<-r20 #T128         in=[3, 9]  r32=t3.row3.w0 r33=t3.row3.w1 r34=t3.row3.w2 r35=t3.row3.w3
+      raw r32..r51: a0030300 a0030301 a0030302 a0030303 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 88aa8de6 282a0e9f 2b933588 fbb00283
+  REF op2 idx<-r20 #T128         in=[9, 3]  r32=t3.row9.w0 r33=t3.row9.w1 r34=t3.row9.w2 r35=t3.row9.w3
+      raw r32..r51: a0030900 a0030901 a0030902 a0030903 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 e0acd132 2b82ac30 a90a82e9 ed0b9ae8
+  REF op2 idx<-r20 #T128         in=[14, 1]  r32=t3.row14.w0 r33=t3.row14.w1 r34=t3.row14.w2 r35=t3.row14.w3
+      raw r32..r51: a0030e00 a0030e01 a0030e02 a0030e03 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 8680a62a d8aeba9a ea0c3a83 b30dce2e
+    se {'ppu2se i key req vld l(0x2030)': 18, 'se2ppu i key rsp sop l(0x2040)': 18, 'se2ppu i key rsp eop l(0x2078)': 18} | drop [] ['0x1514']
+    health (0, 0)
+  op19 src=r20 sdt=T128          in=[3, 9]  NO REPLY
+  op19 src=r20 sdt=T128          in=[9, 3]  NO REPLY
+  op19 src=r20 sdt=T128          in=[14, 1]  NO REPLY
+    se {'ppu2se e key req vld l(0x2000)': 6, 'se2ppu e key rsp sop l(0x2048)': 6, 'se2ppu e key rsp eop l(0x2080)': 6, 'ppu2se i key req vld l(0x2030)': 48, 'se2ppu i key rsp sop l(0x2040)': 48, 'se2ppu i key rsp eop l(0x2078)': 48, 'ppu2se stat key req vld l(0x2038)': 36, 'se2ppu stat key rsp sop l(0x2050)': 36, 'se2ppu stat key rsp eop l(0x2088)': 36} | drop [] ['0x1514']
+    health (0, 0)
+  op19 src=r21 sdt=T128          in=[3, 9]  NO REPLY
+  op19 src=r21 sdt=T128          in=[9, 3]  NO REPLY
+  op19 src=r21 sdt=T128          in=[14, 1]  NO REPLY
+    se {'ppu2se e key req vld l(0x2000)': 2, 'se2ppu e key rsp sop l(0x2048)': 2, 'se2ppu e key rsp eop l(0x2080)': 2, 'ppu2se i key req vld l(0x2030)': 28, 'se2ppu i key rsp sop l(0x2040)': 28, 'se2ppu i key rsp eop l(0x2078)': 28, 'ppu2se stat key req vld l(0x2038)': 12, 'se2ppu stat key rsp sop l(0x2050)': 12, 'se2ppu stat key rsp eop l(0x2088)': 12} | drop [] ['0x1514']
+    health (0, 0)
+  op19 src=r20 sdt=T128 off=2    in=[3, 9]  NO REPLY
+  op19 src=r20 sdt=T128 off=2    in=[9, 3]  NO REPLY
+  op19 src=r20 sdt=T128 off=2    in=[14, 1]  NO REPLY
+    se {'ppu2se e key req vld l(0x2000)': 27, 'se2ppu e key rsp sop l(0x2048)': 27, 'se2ppu e key rsp eop l(0x2080)': 27, 'ppu2se i key req vld l(0x2030)': 153, 'se2ppu i key rsp sop l(0x2040)': 153, 'se2ppu i key rsp eop l(0x2078)': 153, 'ppu2se stat key req vld l(0x2038)': 141, 'se2ppu stat key rsp sop l(0x2050)': 141, 'se2ppu stat key rsp eop l(0x2088)': 141} | drop ['b'] ['0x1514']
+    health (0, 0)
+  op19 src=r20 sdt=T128 b29=1    in=[3, 9]  NO REPLY
+  op19 src=r20 sdt=T128 b29=1    in=[9, 3]  NO REPLY
+  op19 src=r20 sdt=T128 b29=1    in=[14, 1]  NO REPLY
+    se {'ppu2se e key req vld l(0x2000)': 2, 'se2ppu e key rsp sop l(0x2048)': 2, 'se2ppu e key rsp eop l(0x2080)': 2, 'ppu2se i key req vld l(0x2030)': 28, 'se2ppu i key rsp sop l(0x2040)': 28, 'se2ppu i key rsp eop l(0x2078)': 28, 'ppu2se stat key req vld l(0x2038)': 12, 'se2ppu stat key rsp sop l(0x2050)': 12, 'se2ppu stat key rsp eop l(0x2088)': 12} | drop [] ['0x1514']
+    health (0, 0)
+  op19 src=r20 sdt=T32 (32b)     in=[3, 9]  NO REPLY
+  op19 src=r20 sdt=T32 (32b)     in=[9, 3]  NO REPLY
+  op19 src=r20 sdt=T32 (32b)     in=[14, 1]  NO REPLY
+    se {'ppu2se e key req vld l(0x2000)': 4, 'se2ppu e key rsp sop l(0x2048)': 4, 'se2ppu e key rsp eop l(0x2080)': 4, 'ppu2se i key req vld l(0x2030)': 38, 'se2ppu i key rsp sop l(0x2040)': 38, 'se2ppu i key rsp eop l(0x2078)': 38, 'ppu2se stat key req vld l(0x2038)': 24, 'se2ppu stat key rsp sop l(0x2050)': 24, 'se2ppu stat key rsp eop l(0x2088)': 24} | drop [] ['0x1514']
+    health (0, 0)
+write /etc/mcode/mcode_133.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+

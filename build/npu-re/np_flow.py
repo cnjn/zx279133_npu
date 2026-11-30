@@ -34,8 +34,9 @@ def graph(words):
             succ[pc], kind[pc] = [], 'raw'
         elif f.name == 'cmd' and d['op'] in EXITS or f.name == 'end':
             succ[pc], kind[pc] = [], d.get('op', 'end')
-        elif f.name == 'br':
-            succ[pc] = [d['target']] + (nxt if d['cond'] != ALWAYS else [])
+        elif f.name == 'br':  # condition false -> A (bits 46:31), not always PC+1 (exp102)
+            alt = [d['alt']] if d['alt'] < len(words) else []
+            succ[pc] = [d['target']] + (alt if d['cond'] != ALWAYS else [])
         elif f.name == 'b':
             succ[pc] = [d['target']] + nxt
         elif f.name == 'loop':

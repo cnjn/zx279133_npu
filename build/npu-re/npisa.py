@@ -18,6 +18,8 @@ Operand syntax
     [r10.3] ...   execution condition: register bit (word 10, bit 3); see cond_text
     [s1.31] ...   condition: status bit 31 of lookup slot 1 (31 = miss)
     [c317] ...    condition of unknown class, raw; 0x029 (always) is omitted
+    br L, else M  two-way 0108 branch: to L if the condition holds, else to M;
+                  `, else M` is omitted when M = PC+1 (board exp102)
     .x            flag bit 15 on mov/movi: write the field and clear the rest of that
                   register (zero-extend); board exp51-52. Without .x the other bits
                   are kept (exp40).
@@ -266,7 +268,12 @@ class Nop(Fmt):
 
 
 class Br(Fmt):
-    """0108: A = PC+1 (implicit), B = target, COND bits 14:5."""
+    """0108: two-way branch. COND (bits 14:5) true -> B = target (bits 30:15),
+    false -> A = alt (bits 46:31). Board exp102: A is honoured for any PC, all 16 bits
+    (A = 11766 worked), with constant and register conditions alike.
+    The stock images always have A = PC+1; that case prints as `[cond] br B`.
+    Any other A prints as `[cond] br B, else A` (also when COND is always, so the
+    word round-trips exactly). `br B` without `else` assembles with A = PC+1."""
     name = 'br'
     fixed_mask = span((63, 48))
     fixed_val = 0x0108 << 48
@@ -274,17 +281,24 @@ class Br(Fmt):
 
     @staticmethod
     def fields(w, pc):
-        if bits(w, 46, 31) != pc + 1:
-            return None
-        return {'pc': pc, 'target': bits(w, 30, 15), 'cond': bits(w, 14, 5)}
+        return {'pc': pc, 'target': bits(w, 30, 15), 'alt': bits(w, 46, 31), 'cond': bits(w, 14, 5)}
+
+    @staticmethod
+    def explicit_alt(d):
+        """A when it is not the implicit PC+1, else None."""
+        a = d.get('alt')
+        return None if a is None or a == d['pc'] + 1 else a
 
     @staticmethod
     def text(d, lab):
-        return f'{prefix(d)}br {lab(d["target"])}{tail(d)}'
+        a = Br.explicit_alt(d)
+        other = '' if a is None else f', else {lab(a)}'
+        return f'{prefix(d)}br {lab(d["target"])}{other}{tail(d)}'
 
     @staticmethod
     def encode(d):
-        return (Br.fixed_val | put(d['pc'] + 1, 46, 31) | put(d['target'], 30, 15)
+        a = d.get('alt')
+        return (Br.fixed_val | put(d['pc'] + 1 if a is None else a, 46, 31) | put(d['target'], 30, 15)
                 | put(d['cond'], 14, 5) | d.get('rest', 0))
 
 
@@ -1397,6 +1411,8 @@ def code_targets(f, d):
     """All code addresses carried by a decoded instruction (for labels / relocation)."""
     if f is Loop:
         return (d['start'], d['target'])
+    if f is Br and (a := Br.explicit_alt(d)) is not None:
+        return (d['target'], a)
     if f in BRANCHES:
         return (d['target'],)
     if f is Op110 and (addr := f.address(d)) is not None:
@@ -1479,7 +1495,15 @@ def parse(text, pc, labels):
     if mn == 'loop':
         return Loop.encode({'start': target(ops[0]), 'target': target(ops[1]), 'k': int(ops[2], 0)})
     if mn == 'br':
-        return Br.encode({**d, 'pc': pc, 'target': target(ops[0])})
+        alt = None
+        if len(ops) == 2:
+            m = re.fullmatch(r'else\s+(\S+)', ops[1])
+            if not m:
+                raise ValueError("br: second operand must be 'else LABEL'")
+            alt = target(m[1])
+        elif len(ops) != 1:
+            raise ValueError('br: expected `br B` or `br B, else A`')
+        return Br.encode({**d, 'pc': pc, 'target': target(ops[0]), 'alt': alt})
     if mn.startswith('b.'):
         mode, o = parse_cmp_op(mn)
         src, width = parse_reg(ops[0])

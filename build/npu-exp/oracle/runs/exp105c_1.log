@@ -1,0 +1,15 @@
+ok
+[exit 0]
+
+write /tmp/op19c.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+
+start (0, 0) True
+C1 cond=029    word=0018001920800533 reply=NO threads=(0, 0) cpu_ok=True ping=3
+C2 bit32=0     word=0018001820800013 reply=NO threads=(1, 0) cpu_ok=False ping=0
+LETHAL: C2 bit32=0
+write /etc/mcode/mcode_133.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+

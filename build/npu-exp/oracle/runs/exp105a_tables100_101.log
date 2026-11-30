@@ -1,0 +1,36 @@
+write /tmp/op19.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+
+health (0, 0)
+  REF op2 idx<-r20 #100          in=[3, 9]  r32=t100.row3.w0 r33=t100.row3.w1 r34=t100.row3.w2 r35=t100.row3.w3
+      raw r32..r51: a0640300 a0640301 a0640302 a0640303 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 00000000 00000000 be36aa8e 2c0f328b
+  REF op2 idx<-r20 #100          in=[9, 3]  r32=t100.row9.w0 r33=t100.row9.w1 r34=t100.row9.w2 r35=t100.row9.w3
+      raw r32..r51: a0640900 a0640901 a0640902 a0640903 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 fdaa2ec3 ac54d318 a280a2ea 8dceabeb
+  REF op2 idx<-r20 #100          in=[14, 1]  r32=t100.row14.w0 r33=t100.row14.w1 r34=t100.row14.w2 r35=t100.row14.w3
+      raw r32..r51: a0640e00 a0640e01 a0640e02 a0640e03 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 03272000 00000000 00000000 00000000 aaa3d6a1 faa2a8b2 d8aaa2ea bac5860a
+    health (0, 0)
+  op19 src=r20 sdt=100           in=[3, 9]  NO REPLY
+  op19 src=r20 sdt=100           in=[9, 3]  NO REPLY
+  op19 src=r20 sdt=100           in=[14, 1]  NO REPLY
+    health (0, 0)
+  op19 src=r21 sdt=100           in=[3, 9]  NO REPLY
+  op19 src=r21 sdt=100           in=[9, 3]  NO REPLY
+  op19 src=r21 sdt=100           in=[14, 1]  NO REPLY
+    health (0, 0)
+  op19 src=r20 sdt=100 off=2     in=[3, 9]  NO REPLY
+  op19 src=r20 sdt=100 off=2     in=[9, 3]  NO REPLY
+  op19 src=r20 sdt=100 off=2     in=[14, 1]  NO REPLY
+    health (0, 0)
+  op19 src=r20 sdt=100 b29=1     in=[3, 9]  NO REPLY
+  op19 src=r20 sdt=100 b29=1     in=[9, 3]  NO REPLY
+  op19 src=r20 sdt=100 b29=1     in=[14, 1]  NO REPLY
+    health (0, 0)
+  op19 src=r20 sdt=101(32b)      in=[3, 9]  NO REPLY
+  op19 src=r20 sdt=101(32b)      in=[9, 3]  NO REPLY
+  op19 src=r20 sdt=101(32b)      in=[14, 1]  NO REPLY
+    health (0, 0)
+write /etc/mcode/mcode_133.bin file
+version: 0x0001.0x0108.0x0491570c
+[exit 0]
+
